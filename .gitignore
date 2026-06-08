@@ -179,3 +179,36 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Session telemetry data (generated at runtime)
+data/logs/
+
+# MediaPipe model file (large binary, download separately)
+*.task
+
+# Alert sound assets (optional, may be large)
+assets/sounds/*.wav
+assets/sounds/*.mp3
+assets/sounds/*.aiff
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Misc
+*.bak
+*.tmp
+implementation_plan.md

@@ -1,3 +1,4 @@
 mediapipe==0.10.32
 numpy==2.4.2
 opencv-python==4.13.0.92
+PyYAML>=6.0

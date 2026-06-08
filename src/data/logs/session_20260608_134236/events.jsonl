@@ -1,0 +1,57 @@
+{"timestamp": "2026-06-08T13:42:37.523150", "event": "DISTRACTION_DETECTED", "details": {"direction": "up", "pitch": 162.7, "yaw": -4.4}}
+{"timestamp": "2026-06-08T13:42:37.723556", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 49.0}}
+{"timestamp": "2026-06-08T13:42:39.324862", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.2146, "score": 39.9}}
+{"timestamp": "2026-06-08T13:42:39.390344", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:42:43.390551", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.2034, "score": 44.5}}
+{"timestamp": "2026-06-08T13:42:43.657240", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:42:47.757088", "event": "ALERT_ESCALATED", "details": {"level": "WARNING", "score": 53.7}}
+{"timestamp": "2026-06-08T13:42:49.922944", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 48.9}}
+{"timestamp": "2026-06-08T13:42:54.585268", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.2117, "score": 39.3}}
+{"timestamp": "2026-06-08T13:42:54.751910", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:42:55.651325", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.1561, "score": 28.8}}
+{"timestamp": "2026-06-08T13:42:56.018423", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:42:57.551369", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 44.2}}
+{"timestamp": "2026-06-08T13:42:57.684955", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 43.4}}
+{"timestamp": "2026-06-08T13:42:58.516815", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.2095, "score": 39.4}}
+{"timestamp": "2026-06-08T13:42:58.717265", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:42:58.717432", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 39.9}}
+{"timestamp": "2026-06-08T13:42:58.817099", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 40.1}}
+{"timestamp": "2026-06-08T13:43:01.016655", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 45.9}}
+{"timestamp": "2026-06-08T13:43:11.054326", "event": "ALERT_ESCALATED", "details": {"level": "WARNING", "score": 44.9}}
+{"timestamp": "2026-06-08T13:43:19.142773", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.2084, "score": 38.1}}
+{"timestamp": "2026-06-08T13:43:19.709201", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:43:21.076470", "event": "ALERT_ESCALATED", "details": {"level": "CRITICAL", "score": 46.3}}
+{"timestamp": "2026-06-08T13:43:40.500589", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 49.2}}
+{"timestamp": "2026-06-08T13:43:50.163995", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 38.2}}
+{"timestamp": "2026-06-08T13:43:51.130596", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 49.8}}
+{"timestamp": "2026-06-08T13:43:57.730228", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 44.8}}
+{"timestamp": "2026-06-08T13:43:57.862704", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 45.0}}
+{"timestamp": "2026-06-08T13:44:01.726361", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.1529, "score": 22.3}}
+{"timestamp": "2026-06-08T13:44:02.659560", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:44:07.122792", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 49.8}}
+{"timestamp": "2026-06-08T13:44:07.292116", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 48.3}}
+{"timestamp": "2026-06-08T13:44:07.358399", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 48.1}}
+{"timestamp": "2026-06-08T13:44:13.961141", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 49.6}}
+{"timestamp": "2026-06-08T13:44:14.053006", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 49.2}}
+{"timestamp": "2026-06-08T13:44:14.454190", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 48.1}}
+{"timestamp": "2026-06-08T13:44:14.554095", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 46.8}}
+{"timestamp": "2026-06-08T13:44:15.220320", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 46.3}}
+{"timestamp": "2026-06-08T13:44:15.553829", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 46.8}}
+{"timestamp": "2026-06-08T13:44:15.786857", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 47.9}}
+{"timestamp": "2026-06-08T13:44:15.853091", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 48.4}}
+{"timestamp": "2026-06-08T13:44:16.052836", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 48.6}}
+{"timestamp": "2026-06-08T13:44:16.319021", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 49.4}}
+{"timestamp": "2026-06-08T13:44:19.018403", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 49.1}}
+{"timestamp": "2026-06-08T13:44:23.616037", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.1266, "score": 32.4}}
+{"timestamp": "2026-06-08T13:44:27.015175", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:44:27.215405", "event": "ALERT_ESCALATED", "details": {"level": "CAUTION", "score": 43.5}}
+{"timestamp": "2026-06-08T13:44:29.346559", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.1963, "score": 39.6}}
+{"timestamp": "2026-06-08T13:44:30.281140", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:44:31.680674", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.1904, "score": 39.6}}
+{"timestamp": "2026-06-08T13:44:35.745717", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:44:36.878101", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.1133, "score": 24.7}}
+{"timestamp": "2026-06-08T13:44:37.244872", "event": "ALERT_ESCALATED", "details": {"level": "WARNING", "score": 27.1}}
+{"timestamp": "2026-06-08T13:44:42.076673", "event": "DROWSINESS_CLEARED", "details": {}}
+{"timestamp": "2026-06-08T13:44:47.275312", "event": "ALERT_ESCALATED", "details": {"level": "CRITICAL", "score": 50.6}}
+{"timestamp": "2026-06-08T13:44:50.740113", "event": "DROWSINESS_DETECTED", "details": {"ear": 0.1695, "score": 33.7}}
+{"timestamp": "2026-06-08T13:44:55.470849", "event": "DROWSINESS_CLEARED", "details": {}}

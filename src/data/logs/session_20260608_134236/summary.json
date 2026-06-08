@@ -1,0 +1,41 @@
+{
+  "session_id": "20260608_134236",
+  "start_time": "2026-06-08T13:42:36.527986",
+  "end_time": "2026-06-08T13:44:58.042600",
+  "duration_seconds": 141.5,
+  "duration_formatted": "00:02:21",
+  "total_frames": 4198,
+  "drowsiness": {
+    "drowsy_frames": 621,
+    "drowsy_percentage": 14.79,
+    "total_yawns": 0,
+    "total_blinks": 153
+  },
+  "distraction": {
+    "distracted_frames": 4015,
+    "distracted_percentage": 95.64
+  },
+  "alerts": {
+    "total_alerts": 32,
+    "alerts_per_minute": 13.57
+  },
+  "time_in_state": {
+    "ALERT": {
+      "seconds": 0.6,
+      "percentage": 0.4
+    },
+    "CAUTION": {
+      "seconds": 44.2,
+      "percentage": 31.2
+    },
+    "WARNING": {
+      "seconds": 94.4,
+      "percentage": 66.7
+    },
+    "CRITICAL": {
+      "seconds": 2.3,
+      "percentage": 1.6
+    }
+  },
+  "average_fps": 29.7
+}

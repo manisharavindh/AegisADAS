@@ -1,0 +1,71 @@
+# ============================================================
+# AegisADAS Configuration
+# Advanced Embedded Guidance, Intelligence & Safety ADAS Platform
+# ============================================================
+
+camera:
+  index: 1                    # Camera device index (0 = default, 1 = external)
+  resolution: [640, 480]      # Frame width x height
+  fps: 30                     # Target frames per second
+
+# --- Detection Thresholds ---
+detection:
+  drowsiness:
+    ear_threshold: 0.22           # Eye Aspect Ratio below this = eyes closed
+    consecutive_frames: 20        # Frames below threshold to trigger drowsiness
+
+  yawn:
+    mar_threshold: 0.65           # Mouth Aspect Ratio above this = yawning
+    consecutive_frames: 10        # Frames above threshold to confirm yawn
+    yawns_per_minute_warning: 3   # Yawns/min to trigger fatigue warning
+
+  blink:
+    ear_blink_threshold: 0.21    # EAR below this = blink (slightly lower than drowsiness)
+    min_blink_frames: 1           # Minimum frames for a valid blink
+    max_blink_frames: 7           # Maximum frames for a blink (longer = microsleep)
+    normal_blink_rate: [15, 20]   # Normal blinks per minute range
+    high_blink_rate: 25           # Above this = fatigue indicator
+
+  distraction:
+    yaw_threshold: 35.0           # Degrees - looking left/right
+    pitch_down_threshold: -25.0   # Degrees - looking down (negative = down)
+    pitch_up_threshold: 20.0      # Degrees - looking up
+    duration_frames: 15           # Frames of distraction before alert
+
+# --- Attention Scoring ---
+attention:
+  weights:
+    ear: 0.30                     # Weight for eye closure signal
+    mar: 0.20                     # Weight for yawn signal
+    head_pose: 0.25               # Weight for head pose / distraction
+    blink_rate: 0.25              # Weight for blink rate signal
+  smoothing_alpha: 0.15           # EMA smoothing factor (lower = smoother)
+  thresholds:
+    alert: 80                     # Score 80-100: fully alert
+    caution: 50                   # Score 50-79: early fatigue
+    warning: 25                   # Score 25-49: significant fatigue
+    critical: 0                   # Score 0-24: critical drowsiness
+
+# --- Alert System ---
+alerts:
+  enabled: true
+  audio_enabled: true
+  escalation_seconds: [3, 7, 12] # Time thresholds for CAUTION → WARNING → CRITICAL
+  cooldown_seconds: 10            # Minimum time between alerts of same level
+  volume: 0.8                     # Audio volume (0.0 - 1.0)
+
+# --- HUD Display ---
+display:
+  show_landmarks: true            # Draw eye/mouth landmark points
+  show_head_pose_axes: true       # Draw head pose direction axes
+  show_metrics_panel: true        # Show side panel with metrics
+  show_eye_roi: true              # Show zoomed eye region
+  theme: "dark"                   # dark | light
+
+# --- Telemetry ---
+telemetry:
+  log_directory: "data/logs"
+  log_format: "csv"               # csv | jsonl
+  log_interval_ms: 100            # Minimum ms between log entries
+  session_summary: true           # Generate summary on exit
+  event_logging: true             # Log discrete events (alerts, state changes)
