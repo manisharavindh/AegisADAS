@@ -211,4 +211,5 @@ assets/sounds/*.aiff
 # Misc
 *.bak
 *.tmp
-implementation_plan.md
+
+src/data/logs/* 

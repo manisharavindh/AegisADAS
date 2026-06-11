@@ -19,6 +19,8 @@ run:
 # Run unit tests
 test:
 	python tests/test_detectors.py
+	python tests/test_fairness.py
+	python tests/test_esp32_bridge.py
 
 # Install dependencies
 install:

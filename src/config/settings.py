@@ -105,6 +105,30 @@ class DisplayConfig:
     theme: str = "dark"
 
 
+# ─── Calibration ─────────────────────────────────────────────
+
+@dataclass
+class CalibrationConfig:
+    enabled: bool = True
+    calibration_frames: int = 60
+    min_confidence: float = 0.7
+    ear_threshold_ratio: float = 0.70
+    ear_blink_ratio: float = 0.65
+    mar_threshold_multiplier: float = 1.8
+    auto_recalibrate: bool = False
+
+
+# ─── Fairness ────────────────────────────────────────────────
+
+@dataclass
+class FairnessConfig:
+    glasses_compensation: bool = True
+    glasses_ear_variance_threshold: float = 0.015
+    small_eye_mode: str = "auto"
+    ear_temporal_window: int = 3
+    mar_temporal_window: int = 3
+
+
 # ─── Telemetry ───────────────────────────────────────────────
 
 @dataclass
@@ -116,6 +140,17 @@ class TelemetryConfig:
     event_logging: bool = True
 
 
+# ─── ESP32 ───────────────────────────────────────────────────
+
+@dataclass
+class ESP32Config:
+    enabled: bool = False
+    port: str = "auto"
+    baud_rate: int = 115200
+    send_interval_ms: int = 100
+    protocol: str = "binary"
+
+
 # ─── Root Config ─────────────────────────────────────────────
 
 @dataclass
@@ -125,7 +160,10 @@ class AegisConfig:
     attention: AttentionConfig = field(default_factory=AttentionConfig)
     alerts: AlertConfig = field(default_factory=AlertConfig)
     display: DisplayConfig = field(default_factory=DisplayConfig)
+    calibration: CalibrationConfig = field(default_factory=CalibrationConfig)
+    fairness: FairnessConfig = field(default_factory=FairnessConfig)
     telemetry: TelemetryConfig = field(default_factory=TelemetryConfig)
+    esp32: ESP32Config = field(default_factory=ESP32Config)
 
 
 def _apply_dict(dataclass_instance, data: dict):

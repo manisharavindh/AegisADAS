@@ -96,6 +96,16 @@ class HeadPoseEstimator:
         yaw = euler_angles[1, 0]
         roll = euler_angles[2, 0]
 
+        # Fix OpenCV decomposeProjectionMatrix gimbal lock / sign ambiguity
+        if pitch > 90:
+            pitch = pitch - 180
+            yaw = -yaw
+            roll = -roll
+        elif pitch < -90:
+            pitch = pitch + 180
+            yaw = -yaw
+            roll = -roll
+
         # Compute nose direction endpoint for visualization
         nose_end_3d = np.array([(0.0, 0.0, 500.0)], dtype=np.float64)
         nose_end_2d, _ = cv2.projectPoints(

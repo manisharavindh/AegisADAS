@@ -62,6 +62,24 @@ display:
   show_eye_roi: true              # Show zoomed eye region
   theme: "dark"                   # dark | light
 
+# --- Adaptive Calibration ---
+calibration:
+  enabled: true                     # Enable per-user threshold calibration
+  calibration_frames: 60            # Frames to collect baseline (~2 sec)
+  min_confidence: 0.7               # Min face detection confidence during calibration
+  ear_threshold_ratio: 0.70         # % of baseline EAR for drowsiness threshold
+  ear_blink_ratio: 0.65             # % of baseline EAR for blink threshold
+  mar_threshold_multiplier: 1.8     # Multiplier on baseline MAR for yawn threshold
+  auto_recalibrate: false           # Re-calibrate if face geometry shifts
+
+# --- Fairness & Bias Removal ---
+fairness:
+  glasses_compensation: true        # Extra temporal smoothing for glasses users
+  glasses_ear_variance_threshold: 0.015  # EAR variance threshold to auto-detect glasses
+  small_eye_mode: "auto"            # auto | always | never
+  ear_temporal_window: 3            # Frames to average EAR (higher = more stable)
+  mar_temporal_window: 3            # Frames to average MAR
+
 # --- Telemetry ---
 telemetry:
   log_directory: "data/logs"
@@ -69,3 +87,11 @@ telemetry:
   log_interval_ms: 100            # Minimum ms between log entries
   session_summary: true           # Generate summary on exit
   event_logging: true             # Log discrete events (alerts, state changes)
+
+# --- ESP32 Integration ---
+esp32:
+  enabled: false                    # Toggle ESP32 serial bridge
+  port: "auto"                      # auto-detect or explicit e.g. /dev/ttyUSB0
+  baud_rate: 115200
+  send_interval_ms: 100             # Minimum ms between serial sends
+  protocol: "binary"                # binary | json
